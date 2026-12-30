@@ -33,7 +33,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20261228-0800-1430@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T080000
 DTEND;TZID=Europe/Stockholm:20261228T143000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20261228-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T080000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -67,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20261228-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T080000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20261228-0800-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T080000
 DTEND;TZID=Europe/Stockholm:20261228T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -102,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20261228-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T080000
 DTEND;TZID=Europe/Stockholm:20261228T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -119,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20261228-0800-1630@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T080000
 DTEND;TZID=Europe/Stockholm:20261228T163000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -137,7 +137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20261228-0900-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T090000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -155,7 +155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20261228-0930-1430@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T093000
 DTEND;TZID=Europe/Stockholm:20261228T143000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -172,7 +172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20261228-1000-1400@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T100000
 DTEND;TZID=Europe/Stockholm:20261228T140000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -190,7 +190,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20261228-1000-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T100000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)
@@ -207,7 +207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20261228-1030-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T103000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -225,7 +225,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261228-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T120000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -243,7 +243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261228-1200-1530@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T120000
 DTEND;TZID=Europe/Stockholm:20261228T153000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -262,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261228-1400-1630@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T140000
 DTEND;TZID=Europe/Stockholm:20261228T163000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -279,7 +279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20261228-1830-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261228T183000
 DTEND;TZID=Europe/Stockholm:20261228T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -296,7 +296,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20261229-0800-1430@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T080000
 DTEND;TZID=Europe/Stockholm:20261229T143000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -313,7 +313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20261229-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T080000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -330,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20261229-0800-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T080000
 DTEND;TZID=Europe/Stockholm:20261229T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -348,7 +348,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20261229-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T080000
 DTEND;TZID=Europe/Stockholm:20261229T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -365,7 +365,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20261229-0800-1630@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T080000
 DTEND;TZID=Europe/Stockholm:20261229T163000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -383,7 +383,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20261229-0900-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T090000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -400,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20261229-1030-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T103000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -417,7 +417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261229-1100-1430@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T110000
 DTEND;TZID=Europe/Stockholm:20261229T143000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -435,7 +435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20261229-1100-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T110000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -453,7 +453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20261229-1100-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T110000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)
@@ -470,7 +470,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20261229-1100-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T110000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -488,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261229-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T120000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -507,7 +507,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261229-1400-1630@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T140000
 DTEND;TZID=Europe/Stockholm:20261229T163000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -524,7 +524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20261229-1830-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261229T183000
 DTEND;TZID=Europe/Stockholm:20261229T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -541,7 +541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20261230-0800-1400@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T140000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -558,7 +558,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20261230-0800-1430@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T143000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -576,7 +576,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20261230-0800-1430@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T143000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -593,7 +593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20261230-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -610,7 +610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20261230-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -627,7 +627,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20261230-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -645,7 +645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20261230-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -662,18 +662,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20261230-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -682,7 +681,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20261230-0800-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -700,7 +699,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20261230-0900-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T090000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -718,7 +717,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20261230-1100-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T110000
 DTEND;TZID=Europe/Stockholm:20261230T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
@@ -735,7 +734,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20261230-1130-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T113000
 DTEND;TZID=Europe/Stockholm:20261230T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -753,7 +752,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261230-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T120000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -771,7 +770,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261230-1200-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T120000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -790,7 +789,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261230-1400-1630@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T140000
 DTEND;TZID=Europe/Stockholm:20261230T163000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -808,7 +807,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20261230-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T190000
 DTEND;TZID=Europe/Stockholm:20261230T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -826,7 +825,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20261231-0800-1100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T110000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -844,7 +843,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261231-0800-1100@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T110000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -861,7 +860,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -878,7 +877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -896,7 +895,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20261231-0800-1800@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -913,7 +912,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -931,7 +930,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261231-0800-1800@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -949,7 +948,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -967,7 +966,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -984,7 +983,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -1001,7 +1000,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -1019,7 +1018,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20261231-0800-1800@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
@@ -1037,7 +1036,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20261231-0800-1800@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -1054,18 +1053,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20261231-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -1075,7 +1073,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261231-1600-1800@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T160000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -1093,7 +1091,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20261231-1615-1800@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T161500
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1111,7 +1109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20261231-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T190000
 DTEND;TZID=Europe/Stockholm:20261231T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -1128,7 +1126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270101-0800-1800@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T180000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -1147,7 +1145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270101-0800-1800@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T180000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1165,7 +1163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270101-0800-1800@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T180000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -1182,18 +1180,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270101-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -1203,7 +1200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270101-1700-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270101T170000
 DTEND;TZID=Europe/Stockholm:20270101T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -1223,7 +1220,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270101-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270101T190000
 DTEND;TZID=Europe/Stockholm:20270101T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -1240,7 +1237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270102-0800-0930@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T093000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -1258,7 +1255,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270102-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -1276,7 +1273,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270102-0800-0930@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T093000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -1293,7 +1290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270102-0800-1000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T100000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -1311,7 +1308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270102-0800-1000@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T100000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1328,7 +1325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270102-0800-1200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T120000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -1345,18 +1342,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270102-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -1365,7 +1361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270102-0900-0950@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T090000
 DTEND;TZID=Europe/Stockholm:20270102T095000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -1383,7 +1379,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270102-0900-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T090000
 DTEND;TZID=Europe/Stockholm:20270102T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -1402,7 +1398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270102-1000-1130@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T100000
 DTEND;TZID=Europe/Stockholm:20270102T113000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -1419,7 +1415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270102-1000-1130@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T100000
 DTEND;TZID=Europe/Stockholm:20270102T113000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -1438,7 +1434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270102-1200-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T120000
 DTEND;TZID=Europe/Stockholm:20270102T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -1455,7 +1451,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270102-1300-1430@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T130000
 DTEND;TZID=Europe/Stockholm:20270102T143000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -1472,7 +1468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270102-1300-2000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T130000
 DTEND;TZID=Europe/Stockholm:20270102T200000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -1490,7 +1486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270102-1400-1530@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T140000
 DTEND;TZID=Europe/Stockholm:20270102T153000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -1507,7 +1503,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270102-1800-2000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T180000
 DTEND;TZID=Europe/Stockholm:20270102T200000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -1525,7 +1521,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270102-1800-2000@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T180000
 DTEND;TZID=Europe/Stockholm:20270102T200000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1542,7 +1538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270102-1800-2100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T180000
 DTEND;TZID=Europe/Stockholm:20270102T210000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -1560,7 +1556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270102-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T190000
 DTEND;TZID=Europe/Stockholm:20270102T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -1577,7 +1573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270103-0800-0930@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T093000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -1595,7 +1591,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270103-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -1613,7 +1609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270103-0800-1000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T100000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -1631,7 +1627,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270103-0800-1130@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T113000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1648,18 +1644,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270103-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -1668,7 +1663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270103-0900-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T090000
 DTEND;TZID=Europe/Stockholm:20270103T123000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -1686,7 +1681,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270103-1000-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T100000
 DTEND;TZID=Europe/Stockholm:20270103T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -1705,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270103-1000-1130@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T100000
 DTEND;TZID=Europe/Stockholm:20270103T113000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -1722,7 +1717,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270103-1100-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T110000
 DTEND;TZID=Europe/Stockholm:20270103T123000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -1739,7 +1734,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270103-1100-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T110000
 DTEND;TZID=Europe/Stockholm:20270103T123000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -1756,7 +1751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270103-1200-1330@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T120000
 DTEND;TZID=Europe/Stockholm:20270103T133000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -1775,7 +1770,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270103-1200-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T120000
 DTEND;TZID=Europe/Stockholm:20270103T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -1793,7 +1788,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270103-1200-1330@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T120000
 DTEND;TZID=Europe/Stockholm:20270103T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -1810,7 +1805,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270103-1300-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T130000
 DTEND;TZID=Europe/Stockholm:20270103T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -1827,7 +1822,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270103-1530-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T153000
 DTEND;TZID=Europe/Stockholm:20270103T230000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -1845,7 +1840,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270103-1815-2000@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T181500
 DTEND;TZID=Europe/Stockholm:20270103T200000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1863,7 +1858,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270103-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T190000
 DTEND;TZID=Europe/Stockholm:20270103T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -1881,7 +1876,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270103-2020-2300@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T202000
 DTEND;TZID=Europe/Stockholm:20270103T230000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1898,7 +1893,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270104-0800-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T110000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -1915,7 +1910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270104-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -1932,7 +1927,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270104-0800-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -1950,7 +1945,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270104-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -1967,7 +1962,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270104-0800-1630@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T163000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -1984,18 +1979,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270104-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -2004,7 +1998,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270104-1000-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T100000
 DTEND;TZID=Europe/Stockholm:20270104T123000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -2021,7 +2015,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270104-1000-1400@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T100000
 DTEND;TZID=Europe/Stockholm:20270104T140000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -2038,7 +2032,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270104-1030-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T103000
 DTEND;TZID=Europe/Stockholm:20270104T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -2056,7 +2050,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20270104-1100-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T110000
 DTEND;TZID=Europe/Stockholm:20270104T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
@@ -2074,7 +2068,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270104-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T110000
 DTEND;TZID=Europe/Stockholm:20270104T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -2091,7 +2085,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270104-1100-1400@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T110000
 DTEND;TZID=Europe/Stockholm:20270104T140000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -2110,7 +2104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270104-1100-1400@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T110000
 DTEND;TZID=Europe/Stockholm:20270104T140000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is) [Ändrad 
@@ -2130,7 +2124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270104-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T120000
 DTEND;TZID=Europe/Stockholm:20270104T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -2148,7 +2142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270104-1830-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T183000
 DTEND;TZID=Europe/Stockholm:20270104T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -2166,7 +2160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270104-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T190000
 DTEND;TZID=Europe/Stockholm:20270104T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -2183,7 +2177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270105-0800-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T110000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -2200,7 +2194,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270105-0800-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -2218,7 +2212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270105-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -2235,7 +2229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270105-0800-1630@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T163000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -2252,18 +2246,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270105-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -2272,7 +2265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270105-1000-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T100000
 DTEND;TZID=Europe/Stockholm:20270105T123000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -2289,7 +2282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270105-1030-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T103000
 DTEND;TZID=Europe/Stockholm:20270105T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -2307,7 +2300,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270105-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T110000
 DTEND;TZID=Europe/Stockholm:20270105T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -2325,7 +2318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270105-1100-1400@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T110000
 DTEND;TZID=Europe/Stockholm:20270105T140000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is) [Ändrad 
@@ -2344,7 +2337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270105-1100-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T110000
 DTEND;TZID=Europe/Stockholm:20270105T150000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -2361,7 +2354,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270105-1100-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T110000
 DTEND;TZID=Europe/Stockholm:20270105T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -2379,7 +2372,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270105-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T120000
 DTEND;TZID=Europe/Stockholm:20270105T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -2397,7 +2390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270105-1200-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T120000
 DTEND;TZID=Europe/Stockholm:20270105T150000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -2415,7 +2408,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270105-1830-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T183000
 DTEND;TZID=Europe/Stockholm:20270105T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -2433,7 +2426,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270105-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T190000
 DTEND;TZID=Europe/Stockholm:20270105T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -2450,7 +2443,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270106-0800-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T110000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -2467,7 +2460,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270106-0800-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -2486,7 +2479,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270106-0800-1200@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T120000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is) [Ändrad
@@ -2506,7 +2499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270106-0800-1400@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T140000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -2524,7 +2517,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270106-0800-1400@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T140000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -2541,7 +2534,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270106-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -2558,7 +2551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270106-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -2576,7 +2569,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270106-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -2593,18 +2586,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270106-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -2613,7 +2605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270106-0800-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -2630,7 +2622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270106-1000-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T100000
 DTEND;TZID=Europe/Stockholm:20270106T123000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -2648,7 +2640,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20270106-1100-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T110000
 DTEND;TZID=Europe/Stockholm:20270106T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
@@ -2666,7 +2658,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270106-1100-1400@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T110000
 DTEND;TZID=Europe/Stockholm:20270106T140000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is) [Ändrad 
@@ -2685,7 +2677,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270106-1130-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T113000
 DTEND;TZID=Europe/Stockholm:20270106T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -2703,7 +2695,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270106-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T190000
 DTEND;TZID=Europe/Stockholm:20270106T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -2720,7 +2712,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270107-0800-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T110000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -2738,7 +2730,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270107-0800-1430@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T143000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -2755,7 +2747,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270107-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -2772,7 +2764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270107-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -2789,7 +2781,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270107-0800-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -2807,7 +2799,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270107-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -2824,7 +2816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270107-0800-1630@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T163000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -2841,18 +2833,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270107-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -2862,7 +2853,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20270107-0900-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T090000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -2879,7 +2870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270107-1030-1300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T103000
 DTEND;TZID=Europe/Stockholm:20270107T130000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -2896,7 +2887,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270107-1030-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T103000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -2914,7 +2905,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270107-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T110000
 DTEND;TZID=Europe/Stockholm:20270107T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -2932,7 +2923,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20270107-1100-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T110000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)
@@ -2949,7 +2940,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270107-1200-1450@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T120000
 DTEND;TZID=Europe/Stockholm:20270107T145000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -2968,7 +2959,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270107-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T120000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is) [Ändrad
@@ -2988,7 +2979,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270107-1830-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T183000
 DTEND;TZID=Europe/Stockholm:20270107T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -3006,7 +2997,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270107-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T190000
 DTEND;TZID=Europe/Stockholm:20270107T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -3023,7 +3014,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270108-0800-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T110000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -3040,7 +3031,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270108-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -3057,7 +3048,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270108-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -3074,7 +3065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270108-0800-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -3091,7 +3082,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270108-0800-1600@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T160000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -3109,7 +3100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270108-0800-1600@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T160000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -3126,7 +3117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270108-0800-1630@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T163000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -3143,18 +3134,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270108-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -3164,7 +3154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20270108-0900-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T090000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -3182,7 +3172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270108-1000-1430@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T100000
 DTEND;TZID=Europe/Stockholm:20270108T143000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Med klubba) [Ändra
@@ -3202,7 +3192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20270108-1000-1500@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T100000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)
@@ -3219,7 +3209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270108-1030-1300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T103000
 DTEND;TZID=Europe/Stockholm:20270108T130000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -3237,7 +3227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270108-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T110000
 DTEND;TZID=Europe/Stockholm:20270108T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -3255,7 +3245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270108-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T120000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -3273,7 +3263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270108-1200-1500@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T120000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -3292,7 +3282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270108-1700-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T170000
 DTEND;TZID=Europe/Stockholm:20270108T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -3312,7 +3302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270108-1830-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T183000
 DTEND;TZID=Europe/Stockholm:20270108T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -3330,7 +3320,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270108-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T190000
 DTEND;TZID=Europe/Stockholm:20270108T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -3347,7 +3337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270109-0800-0930@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T093000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -3365,7 +3355,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270109-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -3383,7 +3373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270109-0800-0930@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T093000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -3400,7 +3390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270109-0800-1000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T100000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -3418,7 +3408,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270109-0800-1000@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T100000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -3435,7 +3425,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270109-0800-1200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T120000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -3452,18 +3442,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270109-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -3472,7 +3461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270109-0900-0950@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T090000
 DTEND;TZID=Europe/Stockholm:20270109T095000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -3490,7 +3479,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270109-0900-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T090000
 DTEND;TZID=Europe/Stockholm:20270109T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -3510,7 +3499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270109-1000-1130@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T100000
 DTEND;TZID=Europe/Stockholm:20270109T113000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -3527,7 +3516,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270109-1000-1130@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T100000
 DTEND;TZID=Europe/Stockholm:20270109T113000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -3546,7 +3535,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270109-1200-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T120000
 DTEND;TZID=Europe/Stockholm:20270109T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -3563,7 +3552,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270109-1300-1430@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T130000
 DTEND;TZID=Europe/Stockholm:20270109T143000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -3580,7 +3569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270109-1300-2000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T130000
 DTEND;TZID=Europe/Stockholm:20270109T200000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -3598,7 +3587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270109-1400-1530@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T140000
 DTEND;TZID=Europe/Stockholm:20270109T153000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -3616,7 +3605,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20270109-1500-2000@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T150000
 DTEND;TZID=Europe/Stockholm:20270109T200000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -3634,7 +3623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270109-1600-2000@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T160000
 DTEND;TZID=Europe/Stockholm:20270109T200000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -3651,7 +3640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270109-1800-2000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T180000
 DTEND;TZID=Europe/Stockholm:20270109T200000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -3669,7 +3658,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270109-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T190000
 DTEND;TZID=Europe/Stockholm:20270109T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -3686,7 +3675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farsta-idrottsplats-ishallen-20270110-0800-0930@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T093000
 SUMMARY:⛸️ Farsta idrottsplats – Ishallen (Delad is)
@@ -3704,7 +3693,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270110-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -3722,7 +3711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270110-0800-1000@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T100000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -3740,7 +3729,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270110-0800-1130@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T113000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -3757,18 +3746,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270110-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -3778,7 +3766,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270110-1000-1100@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T100000
 DTEND;TZID=Europe/Stockholm:20270110T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -3798,7 +3786,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-ishallen-20270110-1000-1130@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T100000
 DTEND;TZID=Europe/Stockholm:20270110T113000
 SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
@@ -3815,7 +3803,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grimsta-idrottsplats-ishallen-20270110-1100-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T110000
 DTEND;TZID=Europe/Stockholm:20270110T123000
 SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
@@ -3832,7 +3820,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:husby-ishall-ishallen-20270110-1100-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T110000
 DTEND;TZID=Europe/Stockholm:20270110T123000
 SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
@@ -3849,7 +3837,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:karrtorps-idrottsplats-ishallen-20270110-1100-1230@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T110000
 DTEND;TZID=Europe/Stockholm:20270110T123000
 SUMMARY:⛸️ Kärrtorps idrottsplats – Ishallen (Delad is)
@@ -3866,7 +3854,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270110-1200-1330@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T120000
 DTEND;TZID=Europe/Stockholm:20270110T133000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -3885,7 +3873,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-b-hallen-20270110-1200-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T120000
 DTEND;TZID=Europe/Stockholm:20270110T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
@@ -3903,7 +3891,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270110-1200-1330@stockholm-skridsk
  o
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T120000
 DTEND;TZID=Europe/Stockholm:20270110T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -3920,7 +3908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-uterink-20270110-1300-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T130000
 DTEND;TZID=Europe/Stockholm:20270110T230000
 SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
@@ -3937,7 +3925,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanga-idrottsplats-bandyplanen-20270110-1530-2300@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T153000
 DTEND;TZID=Europe/Stockholm:20270110T230000
 SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
@@ -3955,7 +3943,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyplanen-20270110-1800-2300@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T180000
 DTEND;TZID=Europe/Stockholm:20270110T230000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyplanen (Delad is)
@@ -3973,7 +3961,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270110-1815-2000@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T181500
 DTEND;TZID=Europe/Stockholm:20270110T200000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -3991,7 +3979,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270110-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T190000
 DTEND;TZID=Europe/Stockholm:20270110T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -4009,7 +3997,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-bandyplanen-20270110-2020-2300@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T202000
 DTEND;TZID=Europe/Stockholm:20270110T230000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
@@ -4026,18 +4014,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270111-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270111T080000
 DTEND;TZID=Europe/Stockholm:20270111T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -4047,7 +4034,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270111-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270111T190000
 DTEND;TZID=Europe/Stockholm:20270111T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -4064,18 +4051,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspuddens-idrottsplats-isbanan-20270112-0800-2200@stockholm-skridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270112T080000
 DTEND;TZID=Europe/Stockholm:20270112T220000
 SUMMARY:⛸️ Aspuddens idrottsplats – Isbanan (Delad is)
 DESCRIPTION:Anläggning: Aspuddens idrottsplats\nIsyta: Isbanan\nTid: 08:00
- –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: Omklädningsbygg
- naden vid 11-spelsplanen är stängd för renovering till våren 2028. Kon
- stfrusen/öppen is som normalt sett alltid är öppen för allmänheten (e
- j bokningsbar).\nTiderna kan ändras med kort varsel på grund av förenin
- gsaktivitet eller väderlek.\nKälla: https://foreningsservice.stockholm/h
- itta-idrottsanlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplat
- s
+ –22:00\nKlubbregel: Delad is (med & utan klubba)\nInfo: 2026-12-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://foreningsservice.stockholm/hitta-idrottsa
+ nlaggningar-som-bokas/idrottsanlaggning/aspuddens-idrottsplats
 LOCATION:Aspuddens idrottsplats\, Hövdingagatan 20\, 12652 Hägersten
 URL:https://foreningsservice.stockholm/hitta-idrottsanlaggningar-som-bokas/
  idrottsanlaggning/aspuddens-idrottsplats
@@ -4085,7 +4071,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270112-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270112T190000
 DTEND;TZID=Europe/Stockholm:20270112T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)

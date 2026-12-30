@@ -34,7 +34,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20261230-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T080000
 DTEND;TZID=Europe/Stockholm:20261230T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20261231-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270101-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -91,7 +91,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270102-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -110,7 +110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270103-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270104-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -148,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270105-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -167,7 +167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270106-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -186,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270107-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -205,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270108-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -224,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270109-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -243,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270110-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -262,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270111-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270111T080000
 DTEND;TZID=Europe/Stockholm:20270111T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)
@@ -281,7 +281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skarholmstorgets-skridskobana-isbanan-20270112-0800-2100@stockholm-skri
  dsko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270112T080000
 DTEND;TZID=Europe/Stockholm:20270112T210000
 SUMMARY:⛸️ Skärholmstorgets skridskobana – Isbanan (Öppen is)

@@ -34,7 +34,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20261230-1100-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261230T110000
 DTEND;TZID=Europe/Stockholm:20261230T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20261231-0800-1800@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
@@ -70,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20270104-1100-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270104T110000
 DTEND;TZID=Europe/Stockholm:20270104T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stora-mossens-idrottsplats-a-hallen-20270106-1100-1330@stockholm-skrids
  ko
-DTSTAMP:20261230T073512Z
+DTSTAMP:20261230T161708Z
 DTSTART;TZID=Europe/Stockholm:20270106T110000
 DTEND;TZID=Europe/Stockholm:20270106T133000
 SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)

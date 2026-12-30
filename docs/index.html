@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Hitta aktuella tider för allmänhetens skridskoåkning i Stockholm och prenumerera på valfri isbana som en kontinuerligt uppdaterad kalender i Google Kalender, Outlook eller Apple Kalender.">
+  <title>Skridskoåkning i Stockholm – Tider &amp; Kalenderprenumeration</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%E2%9B%B8%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-title" class="skip-link visually-hidden">Hoppa till huvudinnehåll</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <p class="eyebrow">Stockholms stad · Automatisk kalendersynk</p>
+        <h1 id="main-title" tabindex="-1">Allmänhetens skridskoåkning i Stockholm</h1>
+        <p class="lead">
+          Välj vilken ishall, idrottsplats eller konstfrusen parkis du vill åka på – se alla aktuella tider och lägg till en kontinuerligt uppdaterad kalenderprenumeration i <strong>Google Kalender</strong> eller <strong>Outlook</strong>.
+        </p>
+      </div>
+      <div class="status-card" id="scan-status">
+        <div class="status-row">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="status-updated-text">Laddar aktuella skridskotider…</span>
+        </div>
+        <p class="status-sub" id="status-weeks-text">Källa: motionera.stockholm</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container app-layout">
+    <aside class="sidebar" aria-labelledby="choose-venue-heading">
+      <div class="panel">
+        <h2 id="choose-venue-heading" class="panel-title">1. Välj skridskoplats</h2>
+
+        <search class="venue-search">
+          <div class="field">
+            <label for="venue-search-input">Sök anläggning eller stadsdel</label>
+            <input
+              type="search"
+              id="venue-search-input"
+              placeholder="T.ex. Östermalm, Vasaparken, Farsta…"
+            >
+          </div>
+
+          <div class="filter-chips" role="group" aria-label="Filtrera typ av isbana">
+            <button type="button" class="chip" data-category-filter="all" aria-pressed="true">Alla</button>
+            <button type="button" class="chip" data-category-filter="open_today" aria-pressed="false">Öppet idag</button>
+            <button type="button" class="chip" data-category-filter="bokningsbar_anlaggning" aria-pressed="false">Ishallar &amp; IP</button>
+            <button type="button" class="chip" data-category-filter="oppen_konstfrusen" aria-pressed="false">Parkisar</button>
+          </div>
+        </search>
+
+        <p class="result-count" id="venue-count-status" role="status" aria-live="polite"></p>
+
+        <ul class="venue-list" id="venue-list" role="list"></ul>
+      </div>
+    </aside>
+
+    <div class="content-area">
+      <div class="panel detail-panel" id="venue-detail">
+        <div class="venue-header">
+          <div>
+            <div class="venue-badges" id="venue-badges"></div>
+            <h2 id="selected-venue-heading" class="venue-title">Laddar isbanor…</h2>
+            <p class="venue-meta" id="venue-address"></p>
+          </div>
+          <div class="venue-links" id="venue-external-links"></div>
+        </div>
+
+        <div class="notice-banner" id="venue-notice" hidden></div>
+
+        <div class="filter-bar">
+          <div class="field" id="surface-select-wrapper">
+            <label for="surface-select">Isyta på anläggningen</label>
+            <select id="surface-select"></select>
+          </div>
+
+          <div class="field">
+            <label for="stick-select">Klubba &amp; puck</label>
+            <select id="stick-select">
+              <option value="all">Alla tider (oavsett klubbregel)</option>
+              <option value="utan_klubba">Åkning utan klubba (inkl. delad is)</option>
+              <option value="endast_utan_klubba">Endast helt klubbfritt</option>
+              <option value="med_klubba">Spel med klubba tillåtet (inkl. delad is)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="subscribe-box">
+          <div class="subscribe-header">
+            <div>
+              <h3 id="subscribe-heading">2. Prenumerera i din kalender</h3>
+              <p class="subscribe-desc" id="subscribe-summary">
+                Kalendern uppdateras automatiskt var 4:e timme när Stockholms stad publicerar nya veckor eller ändrar tider.
+              </p>
+            </div>
+          </div>
+
+          <div class="url-copy-row">
+            <label for="ics-url-input" class="visually-hidden">Kalenderprenumerationslänk (.ics)</label>
+            <input type="text" id="ics-url-input" class="url-input" readonly value="">
+            <span class="copy-wrap">
+              <button
+                type="button"
+                class="btn btn-primary copy-button"
+                command="--copy"
+                commandfor="ics-url-input"
+              >
+                <svg class="icon icon-copy" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="2"></path>
+                </svg>
+                <svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                </svg>
+                <span class="copy-label">Kopiera länk</span>
+              </button>
+              <span class="copy-tip" role="status"></span>
+            </span>
+          </div>
+
+          <div class="subscribe-actions">
+            <a id="btn-google-cal" class="btn btn-action" href="#" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="2"></line>
+                <line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="2"></line>
+                <line x1="3" y1="10" x2="21" y2="10" stroke="currentColor" stroke-width="2"></line>
+              </svg>
+              Lägg till i Google Kalender
+            </a>
+
+            <a id="btn-outlook-live" class="btn btn-action" href="#" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2"></path>
+                <path d="M4 9h16M9 4v16" fill="none" stroke="currentColor" stroke-width="2"></path>
+              </svg>
+              Outlook.com (Privat)
+            </a>
+
+            <a id="btn-outlook-office" class="btn btn-action" href="#" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="2"></path>
+              </svg>
+              Outlook 365 (Jobb/Skola)
+            </a>
+
+            <a id="btn-webcal" class="btn btn-action" href="#">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2v14m0 0l-4-4m4 4l4-4M4 18v2h16v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              Apple Kalender / App (webcal)
+            </a>
+          </div>
+
+          <details class="help-details">
+            <summary>Så prenumererar du manuellt i Google Kalender eller Outlook (steg för steg)</summary>
+            <div class="help-body">
+              <ol>
+                <li><strong>Google Kalender:</strong> Klicka på knappen <em>Lägg till i Google Kalender</em> ovan, eller öppna Google Kalender på datorn → klicka på <strong>+</strong> bredvid <em>Andra kalendrar</em> → <strong>Från webbadress</strong> → klistra in länken ovan.</li>
+                <li><strong>Outlook:</strong> Klicka på <em>Outlook.com</em> / <em>Outlook 365</em> ovan, eller välj <strong>Lägg till kalender → Prenumerera från webben</strong> och klistra in länken.</li>
+                <li><strong>Automatisk uppdatering:</strong> Ladda <em>inte</em> ned <code>.ics</code>-filen som en engångsimport om du vill ha löpande uppdateringar – använd prenumerationslänken så hämtar kalendern nya tider automatiskt.</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+
+        <div class="schedule-section">
+          <div class="schedule-header">
+            <h3 id="schedule-heading">3. Aktuella skridskotider</h3>
+            <span class="schedule-count" id="schedule-count"></span>
+          </div>
+          <div id="schedule-container" class="schedule-days"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Data hämtas automatiskt från
+        <a href="https://motionera.stockholm/skridskoakning/" target="_blank" rel="noopener noreferrer">Stockholms stad – motionera.stockholm/skridskoakning</a>
+        och <a href="https://motionera.stockholm/hitta-skridskois/" target="_blank" rel="noopener noreferrer">hitta-skridskois</a>.
+        Tider kan ändras med kort varsel på grund av väderlek eller föreningsaktivitet.
+      </p>
+      <p>
+        Öppen källkod på <a href="https://github.com/torstendahlen/stockholm-skridsko" target="_blank" rel="noopener noreferrer">GitHub (torstendahlen/stockholm-skridsko)</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

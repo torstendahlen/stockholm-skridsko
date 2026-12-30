@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Husby ishall (Utan klubba & delad is)
+X-WR-CALNAME:Skridsko: Husby ishall (Utan klubba & delad is)
+DESCRIPTION:Allmänhetens skridskoåkning på Husby ishall (Utan klubba & d
+ elad is). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Husby ishall (Utan klubba & 
+ delad is). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20261228-0800-1430@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T080000
+DTEND;TZID=Europe/Stockholm:20261228T143000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–14:30\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 29
+  december. Ändringar som är gjorda sedan tiderna publicerades första g
+ ången är i fet text.\nTiderna kan ändras med kort varsel på grund av f
+ öreningsaktivitet eller väderlek.\nKälla: https://motionera.stockholm/s
+ kridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20261229-0800-1430@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T080000
+DTEND;TZID=Europe/Stockholm:20261229T143000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–14:30\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 29
+  december. Ändringar som är gjorda sedan tiderna publicerades första g
+ ången är i fet text.\nTiderna kan ändras med kort varsel på grund av f
+ öreningsaktivitet eller väderlek.\nKälla: https://motionera.stockholm/s
+ kridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20261230-0800-1430@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T080000
+DTEND;TZID=Europe/Stockholm:20261230T143000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–14:30\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 29
+  december. Ändringar som är gjorda sedan tiderna publicerades första g
+ ången är i fet text.\nTiderna kan ändras med kort varsel på grund av f
+ öreningsaktivitet eller väderlek.\nKälla: https://motionera.stockholm/s
+ kridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20261231-0800-1800@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Husby ishall – Ishallen (Öppen is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–18:00\
+ nKlubbregel: Allmän åkning\nInformationen är uppdaterad 29 december. Ä
+ ndringar som är gjorda sedan tiderna publicerades första gången är i f
+ et text.\nTiderna kan ändras med kort varsel på grund av föreningsaktiv
+ itet eller väderlek.\nKälla: https://motionera.stockholm/skridskoakning/
+ #aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270102-0900-0950@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T090000
+DTEND;TZID=Europe/Stockholm:20270102T095000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 09:00–09:50\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 29
+  december. Ändringar som är gjorda sedan tiderna publicerades första g
+ ången är i fet text.\nTiderna kan ändras med kort varsel på grund av f
+ öreningsaktivitet eller väderlek.\nKälla: https://motionera.stockholm/s
+ kridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270102-1800-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T180000
+DTEND;TZID=Europe/Stockholm:20270102T210000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 18:00–21:00\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 29
+  december. Ändringar som är gjorda sedan tiderna publicerades första g
+ ången är i fet text.\nTiderna kan ändras med kort varsel på grund av f
+ öreningsaktivitet eller väderlek.\nKälla: https://motionera.stockholm/s
+ kridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270103-0900-1230@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T090000
+DTEND;TZID=Europe/Stockholm:20270103T123000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 09:00–12:30\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 29
+  december. Ändringar som är gjorda sedan tiderna publicerades första g
+ ången är i fet text.\nTiderna kan ändras med kort varsel på grund av f
+ öreningsaktivitet eller väderlek.\nKälla: https://motionera.stockholm/s
+ kridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270104-0800-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T080000
+DTEND;TZID=Europe/Stockholm:20270104T110000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–11:00\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 23
+  december klockan 13.33. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270105-0800-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T080000
+DTEND;TZID=Europe/Stockholm:20270105T110000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–11:00\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 23
+  december klockan 13.33. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270106-0800-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T110000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–11:00\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 23
+  december klockan 13.33. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270107-0800-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T080000
+DTEND;TZID=Europe/Stockholm:20270107T110000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–11:00\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 23
+  december klockan 13.33. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270108-0800-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T080000
+DTEND;TZID=Europe/Stockholm:20270108T110000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 08:00–11:00\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 23
+  december klockan 13.33. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270109-0900-0950@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T090000
+DTEND;TZID=Europe/Stockholm:20270109T095000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 09:00–09:50\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 23
+  december klockan 13.33. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:husby-ishall-ishallen-20270110-1100-1230@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T110000
+DTEND;TZID=Europe/Stockholm:20270110T123000
+SUMMARY:⛸️ Husby ishall – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Husby ishall\nIsyta: Ishallen\nTid: 11:00–12:30\
+ nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppdaterad 23
+  december klockan 13.33. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Husby ishall\, Nykarlebygatan 3\, 16478 Kista
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

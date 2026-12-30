@@ -1,0 +1,285 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Mälarhöjdens idrottsplats – Ishall A
+X-WR-CALNAME:Skridsko: Mälarhöjdens idrottsplats – Ishall A
+DESCRIPTION:Allmänhetens skridskoåkning på Mälarhöjdens idrottsplats (
+ Ishall A\, Alla tider). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Mälarhöjdens idrottsplats 
+ (Ishall A\, Alla tider). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20261228-1200-1500@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T120000
+DTEND;TZID=Europe/Stockholm:20261228T150000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  12:00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicer
+ ades första gången är i fet text.\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20261229-1200-1500@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T120000
+DTEND;TZID=Europe/Stockholm:20261229T150000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  12:00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicer
+ ades första gången är i fet text.\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20261230-1200-1500@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T120000
+DTEND;TZID=Europe/Stockholm:20261230T150000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  12:00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicer
+ ades första gången är i fet text.\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20261231-0800-1800@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  08:00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicer
+ ades första gången är i fet text.\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270102-0800-0930@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T080000
+DTEND;TZID=Europe/Stockholm:20270102T093000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  08:00–09:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicer
+ ades första gången är i fet text.\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270103-0800-0930@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T080000
+DTEND;TZID=Europe/Stockholm:20270103T093000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  08:00–09:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicer
+ ades första gången är i fet text.\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270104-1200-1500@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T120000
+DTEND;TZID=Europe/Stockholm:20270104T150000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  12:00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan ti
+ derna publicerades första gången är i fet text.\nTiderna kan ändras me
+ d kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: h
+ ttps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270105-1200-1500@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T120000
+DTEND;TZID=Europe/Stockholm:20270105T150000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  12:00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan ti
+ derna publicerades första gången är i fet text.\nTiderna kan ändras me
+ d kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: h
+ ttps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270106-0800-1200@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T120000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is) [Ändrad
+  tid]
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  08:00–12:00\nKlubbregel: Delad is (med & utan klubba)\nOBS: Tiden är m
+ arkerad som ändrad (fet text) på motionera.stockholm.\nInformationen är
+  uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tid
+ erna publicerades första gången är i fet text.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270107-1200-1500@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T120000
+DTEND;TZID=Europe/Stockholm:20270107T150000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is) [Ändrad
+  tid]
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  12:00–15:00\nKlubbregel: Delad is (med & utan klubba)\nOBS: Tiden är m
+ arkerad som ändrad (fet text) på motionera.stockholm.\nInformationen är
+  uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tid
+ erna publicerades första gången är i fet text.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270108-1200-1500@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T120000
+DTEND;TZID=Europe/Stockholm:20270108T150000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  12:00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan ti
+ derna publicerades första gången är i fet text.\nTiderna kan ändras me
+ d kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: h
+ ttps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270109-0800-0930@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T080000
+DTEND;TZID=Europe/Stockholm:20270109T093000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  08:00–09:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan ti
+ derna publicerades första gången är i fet text.\nTiderna kan ändras me
+ d kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: h
+ ttps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malarhojdens-idrottsplats-ishall-a-20270110-0800-0930@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T080000
+DTEND;TZID=Europe/Stockholm:20270110T093000
+SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
+DESCRIPTION:Anläggning: Mälarhöjdens idrottsplats\nIsyta: Ishall A\nTid:
+  08:00–09:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen ä
+ r uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan ti
+ derna publicerades första gången är i fet text.\nTiderna kan ändras me
+ d kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: h
+ ttps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Mälarhöjdens idrottsplats\, Lotta Svärds Gränd 2\, 12957 Häge
+ rsten
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

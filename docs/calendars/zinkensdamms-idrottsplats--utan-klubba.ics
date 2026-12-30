@@ -1,0 +1,682 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Zinkensdamms idrottsplats (Utan klubba & delad is)
+X-WR-CALNAME:Skridsko: Zinkensdamms idrottsplats (Utan klubba & delad is)
+DESCRIPTION:Allmänhetens skridskoåkning på Zinkensdamms idrottsplats (Ut
+ an klubba & delad is). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Zinkensdamms idrottsplats (U
+ tan klubba & delad is). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20261228-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T080000
+DTEND;TZID=Europe/Stockholm:20261228T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20261228-1400-1630@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T140000
+DTEND;TZID=Europe/Stockholm:20261228T163000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 4:00–16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20261229-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T080000
+DTEND;TZID=Europe/Stockholm:20261229T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20261229-1400-1630@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T140000
+DTEND;TZID=Europe/Stockholm:20261229T163000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 4:00–16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20261230-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T080000
+DTEND;TZID=Europe/Stockholm:20261230T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20261230-1400-1630@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T140000
+DTEND;TZID=Europe/Stockholm:20261230T163000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 4:00–16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20261231-0800-1100@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T110000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–11:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20261231-0800-1100@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T110000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 0
+ 8:00–11:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20261231-1600-1800@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T160000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 6:00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20261231-1615-1800@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T161500
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 16:15–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270101-0800-1800@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270101T080000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270101-0800-1800@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270101T080000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 0
+ 8:00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270102-0800-1000@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T080000
+DTEND;TZID=Europe/Stockholm:20270102T100000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–10:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270102-1400-1530@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T140000
+DTEND;TZID=Europe/Stockholm:20270102T153000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 4:00–15:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270102-1800-2000@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T180000
+DTEND;TZID=Europe/Stockholm:20270102T200000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 18:00–20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270103-0800-1130@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T080000
+DTEND;TZID=Europe/Stockholm:20270103T113000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270103-1200-1330@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T120000
+DTEND;TZID=Europe/Stockholm:20270103T133000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 2:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerad
+ es första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270103-1815-2000@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T181500
+DTEND;TZID=Europe/Stockholm:20270103T200000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 18:15–20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270103-2020-2300@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T202000
+DTEND;TZID=Europe/Stockholm:20270103T230000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 20:20–23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 29 december. Ändringar som är gjorda sedan tiderna public
+ erades första gången är i fet text.\nTiderna kan ändras med kort varse
+ l på grund av föreningsaktivitet eller väderlek.\nKälla: https://motio
+ nera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270104-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T080000
+DTEND;TZID=Europe/Stockholm:20270104T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270104-1100-1330@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T110000
+DTEND;TZID=Europe/Stockholm:20270104T133000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 1:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270105-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T080000
+DTEND;TZID=Europe/Stockholm:20270105T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270105-1100-1330@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T110000
+DTEND;TZID=Europe/Stockholm:20270105T133000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 1:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270106-0800-1400@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T140000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 0
+ 8:00–14:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270106-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270107-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T080000
+DTEND;TZID=Europe/Stockholm:20270107T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270107-1100-1330@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T110000
+DTEND;TZID=Europe/Stockholm:20270107T133000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 1:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270108-0800-1600@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T080000
+DTEND;TZID=Europe/Stockholm:20270108T160000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270108-1100-1330@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T110000
+DTEND;TZID=Europe/Stockholm:20270108T133000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 1:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270109-0800-1000@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T080000
+DTEND;TZID=Europe/Stockholm:20270109T100000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–10:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270109-1400-1530@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T140000
+DTEND;TZID=Europe/Stockholm:20270109T153000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 4:00–15:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270109-1600-2000@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T160000
+DTEND;TZID=Europe/Stockholm:20270109T200000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 16:00–20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270110-0800-1130@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T080000
+DTEND;TZID=Europe/Stockholm:20270110T113000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 08:00–11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-ishallen-20270110-1200-1330@stockholm-skridsk
+ o
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T120000
+DTEND;TZID=Europe/Stockholm:20270110T133000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Ishallen\nTid: 1
+ 2:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270110-1815-2000@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T181500
+DTEND;TZID=Europe/Stockholm:20270110T200000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 18:15–20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zinkensdamms-idrottsplats-bandyplanen-20270110-2020-2300@stockholm-skri
+ dsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T202000
+DTEND;TZID=Europe/Stockholm:20270110T230000
+SUMMARY:⛸️ Zinkensdamms idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Zinkensdamms idrottsplats\nIsyta: Bandyplanen\nTid
+ : 20:20–23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen 
+ är uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan 
+ tiderna publicerades första gången är i fet text.\nTiderna kan ändras 
+ med kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla:
+  https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Zinkensdamms idrottsplats\, Ringvägen 16\, 11726 Stockholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,892 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Östermalms idrottsplats (Utan klubba & delad is)
+X-WR-CALNAME:Skridsko: Östermalms idrottsplats (Utan klubba & delad is)
+DESCRIPTION:Allmänhetens skridskoåkning på Östermalms idrottsplats (Uta
+ n klubba & delad is). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Östermalms idrottsplats (Ut
+ an klubba & delad is). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261228-0830-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T083000
+DTEND;TZID=Europe/Stockholm:20261228T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20261228-1200-1530@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T120000
+DTEND;TZID=Europe/Stockholm:20261228T153000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 12
+ :00–15:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerade
+ s första gången är i fet text.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20261228-1700-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T170000
+DTEND;TZID=Europe/Stockholm:20261228T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Utan klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 17:00–23:00\nKlubbregel: Utan klubb
+ a\nInformationen är uppdaterad 29 december. Ändringar som är gjorda sed
+ an tiderna publicerades första gången är i fet text.\nTiderna kan ändr
+ as med kort varsel på grund av föreningsaktivitet eller väderlek.\nKäl
+ la: https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261228-1900-2000@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T190000
+DTEND;TZID=Europe/Stockholm:20261228T200000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 19:00–20:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261229-0830-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T083000
+DTEND;TZID=Europe/Stockholm:20261229T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20261229-1100-1430@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T110000
+DTEND;TZID=Europe/Stockholm:20261229T143000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 11
+ :00–14:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerade
+ s första gången är i fet text.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261229-1900-2000@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T190000
+DTEND;TZID=Europe/Stockholm:20261229T200000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 19:00–20:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20261229-1900-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T190000
+DTEND;TZID=Europe/Stockholm:20261229T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Utan klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 19:00–23:00\nKlubbregel: Utan klubb
+ a\nInformationen är uppdaterad 29 december. Ändringar som är gjorda sed
+ an tiderna publicerades första gången är i fet text.\nTiderna kan ändr
+ as med kort varsel på grund av föreningsaktivitet eller väderlek.\nKäl
+ la: https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261230-0830-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T083000
+DTEND;TZID=Europe/Stockholm:20261230T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20261230-1200-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T120000
+DTEND;TZID=Europe/Stockholm:20261230T150000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 12
+ :00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerade
+ s första gången är i fet text.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20261230-1700-1900@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T170000
+DTEND;TZID=Europe/Stockholm:20261230T190000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Utan klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 17:00–19:00\nKlubbregel: Utan klubb
+ a\nInformationen är uppdaterad 29 december. Ändringar som är gjorda sed
+ an tiderna publicerades första gången är i fet text.\nTiderna kan ändr
+ as med kort varsel på grund av föreningsaktivitet eller väderlek.\nKäl
+ la: https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261230-1900-2300@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T190000
+DTEND;TZID=Europe/Stockholm:20261230T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 19:00–23:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 08
+ :00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerade
+ s första gången är i fet text.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261231-0830-1800@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T083000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–18:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270101-0800-1800@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270101T080000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 08
+ :00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerade
+ s första gången är i fet text.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270101-0900-1800@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270101T090000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 09:00–18:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270102-1000-1130@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T100000
+DTEND;TZID=Europe/Stockholm:20270102T113000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 10
+ :00–11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerade
+ s första gången är i fet text.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270102-1100-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T110000
+DTEND;TZID=Europe/Stockholm:20270102T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 11:00–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270103-1100-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T110000
+DTEND;TZID=Europe/Stockholm:20270103T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 11:00–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270103-1200-1330@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T120000
+DTEND;TZID=Europe/Stockholm:20270103T133000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 12
+ :00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerade
+ s första gången är i fet text.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270103-1700-2300@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T170000
+DTEND;TZID=Europe/Stockholm:20270103T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 17:00–23:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270104-0830-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T083000
+DTEND;TZID=Europe/Stockholm:20270104T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270104-1100-1400@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T110000
+DTEND;TZID=Europe/Stockholm:20270104T140000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 11
+ :00–14:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tider
+ na publicerades första gången är i fet text.\nTiderna kan ändras med k
+ ort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: http
+ s://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270104-1700-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T170000
+DTEND;TZID=Europe/Stockholm:20270104T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Utan klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 17:00–23:00\nKlubbregel: Utan klubb
+ a\nInformationen är uppdaterad 23 december klockan 13.33. Ändringar som 
+ är gjorda sedan tiderna publicerades första gången är i fet text.\nTid
+ erna kan ändras med kort varsel på grund av föreningsaktivitet eller v
+ äderlek.\nKälla: https://motionera.stockholm/skridskoakning/#aktuellatid
+ er
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270104-1900-2000@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T190000
+DTEND;TZID=Europe/Stockholm:20270104T200000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 19:00–20:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270105-0830-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T083000
+DTEND;TZID=Europe/Stockholm:20270105T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270105-1200-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T120000
+DTEND;TZID=Europe/Stockholm:20270105T150000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 12
+ :00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tider
+ na publicerades första gången är i fet text.\nTiderna kan ändras med k
+ ort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: http
+ s://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270105-1900-2000@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T190000
+DTEND;TZID=Europe/Stockholm:20270105T200000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 19:00–20:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270105-1900-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T190000
+DTEND;TZID=Europe/Stockholm:20270105T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Utan klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 19:00–23:00\nKlubbregel: Utan klubb
+ a\nInformationen är uppdaterad 23 december klockan 13.33. Ändringar som 
+ är gjorda sedan tiderna publicerades första gången är i fet text.\nTid
+ erna kan ändras med kort varsel på grund av föreningsaktivitet eller v
+ äderlek.\nKälla: https://motionera.stockholm/skridskoakning/#aktuellatid
+ er
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270106-0800-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T110000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 08
+ :00–11:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tider
+ na publicerades första gången är i fet text.\nTiderna kan ändras med k
+ ort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: http
+ s://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-skridskons-dag-20270106-1200-1700@stockholm-skr
+ idsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T120000
+DTEND;TZID=Europe/Stockholm:20270106T170000
+SUMMARY:⛸️ Östermalms idrottsplats: Skridskons dag
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Skridskons dag\nT
+ id: 12:00–17:00\nKlubbregel: Allmän åkning\nInfo: Välkommen till en f
+ artfylld dag med massor av roliga aktiviteter på is! Under dagen kan du d
+ elta i föreningarnas prova på-aktiviteter\, titta på konståkningsuppvi
+ sning\, grilla korv och vara med på skridskodisko\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270106-1800-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T180000
+DTEND;TZID=Europe/Stockholm:20270106T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Utan klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 18:00–23:00\nKlubbregel: Utan klubb
+ a\nInformationen är uppdaterad 23 december klockan 13.33. Ändringar som 
+ är gjorda sedan tiderna publicerades första gången är i fet text.\nTid
+ erna kan ändras med kort varsel på grund av föreningsaktivitet eller v
+ äderlek.\nKälla: https://motionera.stockholm/skridskoakning/#aktuellatid
+ er
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270106-1800-2300@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T180000
+DTEND;TZID=Europe/Stockholm:20270106T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 18:00–23:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270107-0830-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T083000
+DTEND;TZID=Europe/Stockholm:20270107T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270107-1200-1450@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T120000
+DTEND;TZID=Europe/Stockholm:20270107T145000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 12
+ :00–14:50\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tider
+ na publicerades första gången är i fet text.\nTiderna kan ändras med k
+ ort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: http
+ s://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270107-1900-2000@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T190000
+DTEND;TZID=Europe/Stockholm:20270107T200000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 19:00–20:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270107-1900-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T190000
+DTEND;TZID=Europe/Stockholm:20270107T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Utan klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 19:00–23:00\nKlubbregel: Utan klubb
+ a\nInformationen är uppdaterad 23 december klockan 13.33. Ändringar som 
+ är gjorda sedan tiderna publicerades första gången är i fet text.\nTid
+ erna kan ändras med kort varsel på grund av föreningsaktivitet eller v
+ äderlek.\nKälla: https://motionera.stockholm/skridskoakning/#aktuellatid
+ er
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270108-0830-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T083000
+DTEND;TZID=Europe/Stockholm:20270108T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 08:30–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270108-1200-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T120000
+DTEND;TZID=Europe/Stockholm:20270108T150000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 12
+ :00–15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tider
+ na publicerades första gången är i fet text.\nTiderna kan ändras med k
+ ort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: http
+ s://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270109-1000-1130@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T100000
+DTEND;TZID=Europe/Stockholm:20270109T113000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 10
+ :00–11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tider
+ na publicerades första gången är i fet text.\nTiderna kan ändras med k
+ ort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: http
+ s://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270109-1100-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T110000
+DTEND;TZID=Europe/Stockholm:20270109T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 11:00–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270110-1100-1600@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T110000
+DTEND;TZID=Europe/Stockholm:20270110T160000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 11:00–16:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-ishallen-20270110-1200-1330@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T120000
+DTEND;TZID=Europe/Stockholm:20270110T133000
+SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Ishallen\nTid: 12
+ :00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är u
+ ppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tider
+ na publicerades första gången är i fet text.\nTiderna kan ändras med k
+ ort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: http
+ s://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270110-1700-2300@stock
+ holm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T170000
+DTEND;TZID=Europe/Stockholm:20270110T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
+ ubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Rundbana och inne
+ rplan\nTid: 17:00–23:00\nKlubbregel: Utan klubba\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

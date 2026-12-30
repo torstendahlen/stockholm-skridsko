@@ -1,0 +1,901 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Spånga idrottsplats
+X-WR-CALNAME:Skridsko: Spånga idrottsplats
+DESCRIPTION:Allmänhetens skridskoåkning på Spånga idrottsplats (Alla ti
+ der). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Spånga idrottsplats (Alla t
+ ider). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20261228-0800-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T080000
+DTEND;TZID=Europe/Stockholm:20261228T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20261228-0800-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T080000
+DTEND;TZID=Europe/Stockholm:20261228T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerades
+  första gången är i fet text.\nTiderna kan ändras med kort varsel på 
+ grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.s
+ tockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20261228-0800-1630@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T080000
+DTEND;TZID=Europe/Stockholm:20261228T163000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20261228-1830-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T183000
+DTEND;TZID=Europe/Stockholm:20261228T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 18:30
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20261229-0800-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T080000
+DTEND;TZID=Europe/Stockholm:20261229T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerades
+  första gången är i fet text.\nTiderna kan ändras med kort varsel på 
+ grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.s
+ tockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20261229-0800-1630@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T080000
+DTEND;TZID=Europe/Stockholm:20261229T163000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20261229-1100-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T110000
+DTEND;TZID=Europe/Stockholm:20261229T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 11:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20261229-1830-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T183000
+DTEND;TZID=Europe/Stockholm:20261229T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 18:30
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20261230-0800-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T080000
+DTEND;TZID=Europe/Stockholm:20261230T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20261230-0800-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T080000
+DTEND;TZID=Europe/Stockholm:20261230T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20261230-1130-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T113000
+DTEND;TZID=Europe/Stockholm:20261230T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 11:
+ 30–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerades
+  första gången är i fet text.\nTiderna kan ändras med kort varsel på 
+ grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.s
+ tockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20261231-0800-1800@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerades
+  första gången är i fet text.\nTiderna kan ändras med kort varsel på 
+ grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.s
+ tockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20261231-0800-1800@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270102-0800-0930@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T080000
+DTEND;TZID=Europe/Stockholm:20270102T093000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –09:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270102-0800-1000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T080000
+DTEND;TZID=Europe/Stockholm:20270102T100000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –10:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270102-0800-1200@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T080000
+DTEND;TZID=Europe/Stockholm:20270102T120000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–12:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerades
+  första gången är i fet text.\nTiderna kan ändras med kort varsel på 
+ grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.s
+ tockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270102-1300-2000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T130000
+DTEND;TZID=Europe/Stockholm:20270102T200000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 13:00
+ –20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270102-1800-2000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T180000
+DTEND;TZID=Europe/Stockholm:20270102T200000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 18:
+ 00–20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerades
+  första gången är i fet text.\nTiderna kan ändras med kort varsel på 
+ grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.s
+ tockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270103-0800-1000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T080000
+DTEND;TZID=Europe/Stockholm:20270103T100000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –10:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270103-1000-1130@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T100000
+DTEND;TZID=Europe/Stockholm:20270103T113000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 10:00
+ –11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270103-1300-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T130000
+DTEND;TZID=Europe/Stockholm:20270103T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 13:00
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270103-1530-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T153000
+DTEND;TZID=Europe/Stockholm:20270103T230000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 15:
+ 30–23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 29 december. Ändringar som är gjorda sedan tiderna publicerades
+  första gången är i fet text.\nTiderna kan ändras med kort varsel på 
+ grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.s
+ tockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270104-0800-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T080000
+DTEND;TZID=Europe/Stockholm:20270104T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270104-0800-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T080000
+DTEND;TZID=Europe/Stockholm:20270104T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270104-0800-1630@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T080000
+DTEND;TZID=Europe/Stockholm:20270104T163000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270104-1830-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T183000
+DTEND;TZID=Europe/Stockholm:20270104T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 18:30
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270105-0800-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T080000
+DTEND;TZID=Europe/Stockholm:20270105T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270105-0800-1630@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T080000
+DTEND;TZID=Europe/Stockholm:20270105T163000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270105-1100-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T110000
+DTEND;TZID=Europe/Stockholm:20270105T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 11:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270105-1830-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T183000
+DTEND;TZID=Europe/Stockholm:20270105T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 18:30
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270106-0800-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270106-0800-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270106-1130-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T113000
+DTEND;TZID=Europe/Stockholm:20270106T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 11:
+ 30–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270107-0800-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T080000
+DTEND;TZID=Europe/Stockholm:20270107T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270107-0800-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T080000
+DTEND;TZID=Europe/Stockholm:20270107T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270107-0800-1630@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T080000
+DTEND;TZID=Europe/Stockholm:20270107T163000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270107-1830-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T183000
+DTEND;TZID=Europe/Stockholm:20270107T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 18:30
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270108-0800-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T080000
+DTEND;TZID=Europe/Stockholm:20270108T150000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270108-0800-1600@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T080000
+DTEND;TZID=Europe/Stockholm:20270108T160000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–16:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270108-0800-1630@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T080000
+DTEND;TZID=Europe/Stockholm:20270108T163000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –16:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270108-1830-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T183000
+DTEND;TZID=Europe/Stockholm:20270108T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 18:30
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270109-0800-0930@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T080000
+DTEND;TZID=Europe/Stockholm:20270109T093000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –09:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270109-0800-1000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T080000
+DTEND;TZID=Europe/Stockholm:20270109T100000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –10:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270109-0800-1200@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T080000
+DTEND;TZID=Europe/Stockholm:20270109T120000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 08:
+ 00–12:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270109-1300-2000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T130000
+DTEND;TZID=Europe/Stockholm:20270109T200000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 13:00
+ –20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270109-1800-2000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T180000
+DTEND;TZID=Europe/Stockholm:20270109T200000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 18:
+ 00–20:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270110-0800-1000@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T080000
+DTEND;TZID=Europe/Stockholm:20270110T100000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 08:00
+ –10:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-ishallen-20270110-1000-1130@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T100000
+DTEND;TZID=Europe/Stockholm:20270110T113000
+SUMMARY:⛸️ Spånga idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Ishallen\nTid: 10:00
+ –11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-uterink-20270110-1300-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T130000
+DTEND;TZID=Europe/Stockholm:20270110T230000
+SUMMARY:⛸️ Spånga idrottsplats – Uterink (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Uterink\nTid: 13:00
+ –23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spanga-idrottsplats-bandyplanen-20270110-1530-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T153000
+DTEND;TZID=Europe/Stockholm:20270110T230000
+SUMMARY:⛸️ Spånga idrottsplats – Bandyplanen (Delad is)
+DESCRIPTION:Anläggning: Spånga idrottsplats\nIsyta: Bandyplanen\nTid: 15:
+ 30–23:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är up
+ pdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tidern
+ a publicerades första gången är i fet text.\nTiderna kan ändras med ko
+ rt varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https
+ ://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Spånga idrottsplats\, Solhems hagväg 4\, 16356 Spånga
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

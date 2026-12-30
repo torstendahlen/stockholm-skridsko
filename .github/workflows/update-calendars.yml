@@ -1,0 +1,54 @@
+name: Uppdatera skridskotider & kalendrar
+
+on:
+  schedule:
+    # Kör var 4:e timme (kl. 00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC)
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "pyproject.toml"
+      - ".github/workflows/update-calendars.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-skridsko-calendars
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-publish:
+    name: Scanna motionera.stockholm & uppdatera .ics
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checka ut repository
+        uses: actions/checkout@v4
+
+      - name: Konfigurera Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kör enhetstester
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+
+      - name: Scanna skridskotider och bygg .ics-kalendrar
+        run: PYTHONPATH=src python -m stockholm_skridsko.cli --output-dir docs
+
+      - name: Committa och pusha om tider har ändrats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data docs/calendars
+          if git diff --cached --quiet; then
+            echo "Inga ändringar i skridskoschemat."
+          else
+            git commit -m "chore(kalender): uppdatera skridskotider ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
+            git push
+          fi

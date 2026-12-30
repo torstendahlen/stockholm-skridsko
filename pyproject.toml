@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stockholm-skridsko"
+version = "1.0.0"
+description = "Scannar allmänhetens skridskoåkning i Stockholm från motionera.stockholm och genererar kontinuerligt uppdaterade iCalendar (.ics)-prenumerationer."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Torsten Dahlén" }]
+dependencies = []
+
+[project.scripts]
+stockholm-skridsko = "stockholm_skridsko.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,285 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Kungsträdgårdens isbana (Utan klubba & delad is)
+X-WR-CALNAME:Skridsko: Kungsträdgårdens isbana (Utan klubba & delad is)
+DESCRIPTION:Allmänhetens skridskoåkning på Kungsträdgårdens isbana (Ut
+ an klubba & delad is). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Kungsträdgårdens isbana (U
+ tan klubba & delad is). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20261230-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T090000
+DTEND;TZID=Europe/Stockholm:20261230T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20261231-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T090000
+DTEND;TZID=Europe/Stockholm:20261231T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270101-1000-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270101T100000
+DTEND;TZID=Europe/Stockholm:20270101T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 10
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Helgdagsöppet: Skridskouthyrn
+ ing 10.00–20.00\, isbanan stänger 21.00.\nTiderna kan ändras med kort 
+ varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https://
+ motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isbana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270102-1000-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T100000
+DTEND;TZID=Europe/Stockholm:20270102T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 10
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 10.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270103-1000-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T100000
+DTEND;TZID=Europe/Stockholm:20270103T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 10
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 10.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270104-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T090000
+DTEND;TZID=Europe/Stockholm:20270104T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270105-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T090000
+DTEND;TZID=Europe/Stockholm:20270105T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270106-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T090000
+DTEND;TZID=Europe/Stockholm:20270106T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270107-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T090000
+DTEND;TZID=Europe/Stockholm:20270107T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270108-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T090000
+DTEND;TZID=Europe/Stockholm:20270108T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270109-1000-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T100000
+DTEND;TZID=Europe/Stockholm:20270109T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 10
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 10.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270110-1000-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T100000
+DTEND;TZID=Europe/Stockholm:20270110T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 10
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 10.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270111-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270111T090000
+DTEND;TZID=Europe/Stockholm:20270111T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kungstradgardens-isbana-isbanan-20270112-0900-2100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270112T090000
+DTEND;TZID=Europe/Stockholm:20270112T210000
+SUMMARY:⛸️ Kungsträdgårdens isbana – Isbanan (Utan klubba)
+DESCRIPTION:Anläggning: Kungsträdgårdens isbana\nIsyta: Isbanan\nTid: 09
+ :00–21:00\nKlubbregel: Utan klubba\nInfo: Skridskouthyrning 09.00–20.0
+ 0\, isbanan stänger 21.00. Klubbor ej tillåtna.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/hitta-skridskois/skridskois/kungstradgardens-isb
+ ana/
+LOCATION:Kungsträdgårdens isbana\, 11447 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/kungstradgarden
+ s-isbana/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

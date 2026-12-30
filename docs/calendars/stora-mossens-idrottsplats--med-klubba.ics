@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Stora Mossens idrottsplats (Med klubba & delad is)
+X-WR-CALNAME:Skridsko: Stora Mossens idrottsplats (Med klubba & delad is)
+DESCRIPTION:Allmänhetens skridskoåkning på Stora Mossens idrottsplats (M
+ ed klubba & delad is). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Stora Mossens idrottsplats (
+ Med klubba & delad is). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20261228-0930-1430@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T093000
+DTEND;TZID=Europe/Stockholm:20261228T143000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 09:30–14:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20261230-0800-1430@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T080000
+DTEND;TZID=Europe/Stockholm:20261230T143000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 08:00–14:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-a-hallen-20261230-1100-1330@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T110000
+DTEND;TZID=Europe/Stockholm:20261230T133000
+SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: A-hallen\nTid: 
+ 11:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-a-hallen-20261231-0800-1800@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: A-hallen\nTid: 
+ 08:00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20261231-0800-1800@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 08:00–18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270102-1200-1330@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T120000
+DTEND;TZID=Europe/Stockholm:20270102T133000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 12:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270103-1200-1330@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T120000
+DTEND;TZID=Europe/Stockholm:20270103T133000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 12:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 29 december. Ändringar som är gjorda sedan tiderna publicera
+ des första gången är i fet text.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-a-hallen-20270104-1100-1330@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T110000
+DTEND;TZID=Europe/Stockholm:20270104T133000
+SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: A-hallen\nTid: 
+ 11:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tid
+ erna publicerades första gången är i fet text.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270104-1100-1400@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T110000
+DTEND;TZID=Europe/Stockholm:20270104T140000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is) [Ändrad 
+ tid]
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 11:00–14:00\nKlubbregel: Delad is (med & utan klubba)\nOBS: Tiden är ma
+ rkerad som ändrad (fet text) på motionera.stockholm.\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270105-1100-1400@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T110000
+DTEND;TZID=Europe/Stockholm:20270105T140000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is) [Ändrad 
+ tid]
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 11:00–14:00\nKlubbregel: Delad is (med & utan klubba)\nOBS: Tiden är ma
+ rkerad som ändrad (fet text) på motionera.stockholm.\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-a-hallen-20270106-1100-1330@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T110000
+DTEND;TZID=Europe/Stockholm:20270106T133000
+SUMMARY:⛸️ Stora Mossens idrottsplats – A-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: A-hallen\nTid: 
+ 11:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tid
+ erna publicerades första gången är i fet text.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270106-1100-1400@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T110000
+DTEND;TZID=Europe/Stockholm:20270106T140000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is) [Ändrad 
+ tid]
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 11:00–14:00\nKlubbregel: Delad is (med & utan klubba)\nOBS: Tiden är ma
+ rkerad som ändrad (fet text) på motionera.stockholm.\nInformationen är 
+ uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tide
+ rna publicerades första gången är i fet text.\nTiderna kan ändras med 
+ kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: htt
+ ps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270107-0800-1430@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T080000
+DTEND;TZID=Europe/Stockholm:20270107T143000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 08:00–14:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tid
+ erna publicerades första gången är i fet text.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270108-1000-1430@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T100000
+DTEND;TZID=Europe/Stockholm:20270108T143000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Med klubba) [Ändra
+ d tid]
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 10:00–14:30\nKlubbregel: Med klubba\nOBS: Tiden är markerad som ändrad
+  (fet text) på motionera.stockholm.\nInformationen är uppdaterad 23 dece
+ mber klockan 13.33. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270109-1200-1330@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T120000
+DTEND;TZID=Europe/Stockholm:20270109T133000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 12:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tid
+ erna publicerades första gången är i fet text.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stora-mossens-idrottsplats-b-hallen-20270110-1200-1330@stockholm-skrids
+ ko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T120000
+DTEND;TZID=Europe/Stockholm:20270110T133000
+SUMMARY:⛸️ Stora Mossens idrottsplats – B-hallen (Delad is)
+DESCRIPTION:Anläggning: Stora Mossens idrottsplats\nIsyta: B-hallen\nTid: 
+ 12:00–13:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är
+  uppdaterad 23 december klockan 13.33. Ändringar som är gjorda sedan tid
+ erna publicerades första gången är i fet text.\nTiderna kan ändras med
+  kort varsel på grund av föreningsaktivitet eller väderlek.\nKälla: ht
+ tps://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Stora Mossens idrottsplats\, Mosskroken 13\, 16756 Bromma
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

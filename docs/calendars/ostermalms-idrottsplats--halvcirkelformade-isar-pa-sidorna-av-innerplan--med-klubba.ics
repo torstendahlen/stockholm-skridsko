@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Med klubba & delad is)
+X-WR-CALNAME:Skridsko: Östermalms idrottsplats – Halvcirkelformade isar 
+ på sidorna av innerplan (Med klubba & delad is)
+DESCRIPTION:Allmänhetens skridskoåkning på Östermalms idrottsplats (Hal
+ vcirkelformade isar på sidorna av innerplan\, Med klubba & delad is). Kä
+ lla: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Östermalms idrottsplats (Ha
+ lvcirkelformade isar på sidorna av innerplan\, Med klubba & delad is). K
+ älla: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270101-1700-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270101T170000
+DTEND;TZID=Europe/Stockholm:20270101T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Med klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 17:00–23:00\nKlubbregel: Med klubba
+ \nInformationen är uppdaterad 29 december. Ändringar som är gjorda seda
+ n tiderna publicerades första gången är i fet text.\nTiderna kan ändra
+ s med kort varsel på grund av föreningsaktivitet eller väderlek.\nKäll
+ a: https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270102-0900-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T090000
+DTEND;TZID=Europe/Stockholm:20270102T110000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Med klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 09:00–11:00\nKlubbregel: Med klubba
+ \nInformationen är uppdaterad 29 december. Ändringar som är gjorda seda
+ n tiderna publicerades första gången är i fet text.\nTiderna kan ändra
+ s med kort varsel på grund av föreningsaktivitet eller väderlek.\nKäll
+ a: https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270103-1000-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T100000
+DTEND;TZID=Europe/Stockholm:20270103T110000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Med klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 10:00–11:00\nKlubbregel: Med klubba
+ \nInformationen är uppdaterad 29 december. Ändringar som är gjorda seda
+ n tiderna publicerades första gången är i fet text.\nTiderna kan ändra
+ s med kort varsel på grund av föreningsaktivitet eller väderlek.\nKäll
+ a: https://motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270108-1700-2300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T170000
+DTEND;TZID=Europe/Stockholm:20270108T230000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Med klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 17:00–23:00\nKlubbregel: Med klubba
+ \nInformationen är uppdaterad 23 december klockan 13.33. Ändringar som 
+ är gjorda sedan tiderna publicerades första gången är i fet text.\nTid
+ erna kan ändras med kort varsel på grund av föreningsaktivitet eller v
+ äderlek.\nKälla: https://motionera.stockholm/skridskoakning/#aktuellatid
+ er
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270109-0900-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T090000
+DTEND;TZID=Europe/Stockholm:20270109T110000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Med klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 09:00–11:00\nKlubbregel: Med klubba
+ \nInformationen är uppdaterad 23 december klockan 13.33. Ändringar som 
+ är gjorda sedan tiderna publicerades första gången är i fet text.\nTid
+ erna kan ändras med kort varsel på grund av föreningsaktivitet eller v
+ äderlek.\nKälla: https://motionera.stockholm/skridskoakning/#aktuellatid
+ er
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
+ 20270110-1000-1100@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T100000
+DTEND;TZID=Europe/Stockholm:20270110T110000
+SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
+ rna av innerplan (Med klubba)
+DESCRIPTION:Anläggning: Östermalms idrottsplats\nIsyta: Halvcirkelformade
+  isar på sidorna av innerplan\nTid: 10:00–11:00\nKlubbregel: Med klubba
+ \nInformationen är uppdaterad 23 december klockan 13.33. Ändringar som 
+ är gjorda sedan tiderna publicerades första gången är i fet text.\nTid
+ erna kan ändras med kort varsel på grund av föreningsaktivitet eller v
+ äderlek.\nKälla: https://motionera.stockholm/skridskoakning/#aktuellatid
+ er
+LOCATION:Östermalms idrottsplats\, Södra Fiskartorpsvägen 2\, 11433 Stoc
+ kholm
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

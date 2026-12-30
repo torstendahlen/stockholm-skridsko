@@ -1,0 +1,255 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stockholm Skridsko//Allmanhetens Akning//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Skridsko: Grimsta idrottsplats
+X-WR-CALNAME:Skridsko: Grimsta idrottsplats
+DESCRIPTION:Allmänhetens skridskoåkning på Grimsta idrottsplats (Alla ti
+ der). Källa: motionera.stockholm.
+X-WR-CALDESC:Allmänhetens skridskoåkning på Grimsta idrottsplats (Alla t
+ ider). Källa: motionera.stockholm.
+TIMEZONE-ID:Europe/Stockholm
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+X-LIC-LOCATION:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20261228-1000-1400@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261228T100000
+DTEND;TZID=Europe/Stockholm:20261228T140000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 10:00
+ –14:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20261229-1100-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261229T110000
+DTEND;TZID=Europe/Stockholm:20261229T150000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 11:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20261230-0800-1400@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261230T080000
+DTEND;TZID=Europe/Stockholm:20261230T140000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –14:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20261231T080000
+DTEND;TZID=Europe/Stockholm:20261231T180000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –18:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270102-1000-1130@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270102T100000
+DTEND;TZID=Europe/Stockholm:20270102T113000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 10:00
+ –11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270103-1100-1230@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270103T110000
+DTEND;TZID=Europe/Stockholm:20270103T123000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 11:00
+ –12:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 29 december. Ändringar som är gjorda sedan tiderna publicerades f
+ örsta gången är i fet text.\nTiderna kan ändras med kort varsel på gr
+ und av föreningsaktivitet eller väderlek.\nKälla: https://motionera.sto
+ ckholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270104-1000-1400@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270104T100000
+DTEND;TZID=Europe/Stockholm:20270104T140000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 10:00
+ –14:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270105-1100-1500@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270105T110000
+DTEND;TZID=Europe/Stockholm:20270105T150000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 11:00
+ –15:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270106-0800-1400@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270106T080000
+DTEND;TZID=Europe/Stockholm:20270106T140000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 08:00
+ –14:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270107-1030-1300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270107T103000
+DTEND;TZID=Europe/Stockholm:20270107T130000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 10:30
+ –13:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270108-1030-1300@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270108T103000
+DTEND;TZID=Europe/Stockholm:20270108T130000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 10:30
+ –13:00\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270109-1000-1130@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270109T100000
+DTEND;TZID=Europe/Stockholm:20270109T113000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 10:00
+ –11:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grimsta-idrottsplats-ishallen-20270110-1100-1230@stockholm-skridsko
+DTSTAMP:20261230T073512Z
+DTSTART;TZID=Europe/Stockholm:20270110T110000
+DTEND;TZID=Europe/Stockholm:20270110T123000
+SUMMARY:⛸️ Grimsta idrottsplats – Ishallen (Delad is)
+DESCRIPTION:Anläggning: Grimsta idrottsplats\nIsyta: Ishallen\nTid: 11:00
+ –12:30\nKlubbregel: Delad is (med & utan klubba)\nInformationen är uppd
+ aterad 23 december klockan 13.33. Ändringar som är gjorda sedan tiderna 
+ publicerades första gången är i fet text.\nTiderna kan ändras med kort
+  varsel på grund av föreningsaktivitet eller väderlek.\nKälla: https:/
+ /motionera.stockholm/skridskoakning/#aktuellatider
+LOCATION:Grimsta idrottsplats\, Gulddragargränd 100\, 16258 Vällingby
+URL:https://motionera.stockholm/skridskoakning/#aktuellatider
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

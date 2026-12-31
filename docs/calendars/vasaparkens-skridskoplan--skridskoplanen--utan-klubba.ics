@@ -34,81 +34,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:vasaparkens-skridskoplan-skridskoplanen-20261230-0800-1200@stockholm-sk
- ridsko
-DTSTAMP:20261230T161708Z
-DTSTART;TZID=Europe/Stockholm:20261230T080000
-DTEND;TZID=Europe/Stockholm:20261230T120000
-SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
-DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
- id: 08:00–12:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
- ba (service/spolning 12.00–13.00).\nTiderna kan ändras med kort varsel 
- på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
- ra.stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
-LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
-URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
- idskoplan/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:vasaparkens-skridskoplan-skridskoplanen-20261230-1300-1700@stockholm-sk
- ridsko
-DTSTAMP:20261230T161708Z
-DTSTART;TZID=Europe/Stockholm:20261230T130000
-DTEND;TZID=Europe/Stockholm:20261230T170000
-SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
-DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
- id: 13:00–17:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
- ba (service/spolning 17.00–18.00).\nTiderna kan ändras med kort varsel 
- på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
- ra.stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
-LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
-URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
- idskoplan/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:vasaparkens-skridskoplan-skridskoplanen-20261230-1800-1900@stockholm-sk
- ridsko
-DTSTAMP:20261230T161708Z
-DTSTART;TZID=Europe/Stockholm:20261230T180000
-DTEND;TZID=Europe/Stockholm:20261230T190000
-SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
-DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
- id: 18:00–19:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
- ba.\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet 
- eller väderlek.\nKälla: https://motionera.stockholm/hitta-skridskois/skr
- idskois/vasaparkens-skridskoplan/
-LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
-URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
- idskoplan/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:vasaparkens-skridskoplan-skridskoplanen-20261230-2100-2200@stockholm-sk
- ridsko
-DTSTAMP:20261230T161708Z
-DTSTART;TZID=Europe/Stockholm:20261230T210000
-DTEND;TZID=Europe/Stockholm:20261230T220000
-SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
-DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
- id: 21:00–22:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
- ba. Belysningen släcks kl. 22.00.\nTiderna kan ändras med kort varsel p
- å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
- a.stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
-LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
-URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
- idskoplan/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20261231-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -126,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20261231-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261231T130000
 DTEND;TZID=Europe/Stockholm:20261231T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -144,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20261231-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261231T180000
 DTEND;TZID=Europe/Stockholm:20261231T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -162,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20261231-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261231T210000
 DTEND;TZID=Europe/Stockholm:20261231T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -180,7 +108,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270101-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -198,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270101-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270101T130000
 DTEND;TZID=Europe/Stockholm:20270101T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -216,7 +144,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270101-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270101T180000
 DTEND;TZID=Europe/Stockholm:20270101T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -234,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270101-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270101T210000
 DTEND;TZID=Europe/Stockholm:20270101T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -252,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270102-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -270,7 +198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270102-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270102T130000
 DTEND;TZID=Europe/Stockholm:20270102T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -288,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270102-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270102T180000
 DTEND;TZID=Europe/Stockholm:20270102T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -306,7 +234,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270102-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270102T210000
 DTEND;TZID=Europe/Stockholm:20270102T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -324,7 +252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270103-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -342,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270103-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270103T130000
 DTEND;TZID=Europe/Stockholm:20270103T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -360,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270103-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270103T180000
 DTEND;TZID=Europe/Stockholm:20270103T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -378,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270103-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270103T210000
 DTEND;TZID=Europe/Stockholm:20270103T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -396,7 +324,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270104-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -414,7 +342,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270104-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270104T130000
 DTEND;TZID=Europe/Stockholm:20270104T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -432,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270104-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270104T180000
 DTEND;TZID=Europe/Stockholm:20270104T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -450,7 +378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270104-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270104T210000
 DTEND;TZID=Europe/Stockholm:20270104T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -468,7 +396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270105-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -486,7 +414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270105-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270105T130000
 DTEND;TZID=Europe/Stockholm:20270105T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -504,7 +432,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270105-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270105T180000
 DTEND;TZID=Europe/Stockholm:20270105T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -522,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270105-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270105T210000
 DTEND;TZID=Europe/Stockholm:20270105T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -540,7 +468,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270106-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -558,7 +486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270106-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270106T130000
 DTEND;TZID=Europe/Stockholm:20270106T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -576,7 +504,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270106-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270106T180000
 DTEND;TZID=Europe/Stockholm:20270106T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -594,7 +522,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270106-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270106T210000
 DTEND;TZID=Europe/Stockholm:20270106T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -612,7 +540,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270107-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -630,7 +558,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270107-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270107T130000
 DTEND;TZID=Europe/Stockholm:20270107T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -648,7 +576,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270107-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270107T180000
 DTEND;TZID=Europe/Stockholm:20270107T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -666,7 +594,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270107-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270107T210000
 DTEND;TZID=Europe/Stockholm:20270107T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -684,7 +612,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270108-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -702,7 +630,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270108-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270108T130000
 DTEND;TZID=Europe/Stockholm:20270108T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -720,7 +648,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270108-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270108T180000
 DTEND;TZID=Europe/Stockholm:20270108T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -738,7 +666,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270108-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270108T210000
 DTEND;TZID=Europe/Stockholm:20270108T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -756,7 +684,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270109-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -774,7 +702,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270109-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270109T130000
 DTEND;TZID=Europe/Stockholm:20270109T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -792,7 +720,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270109-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270109T180000
 DTEND;TZID=Europe/Stockholm:20270109T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -810,7 +738,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270109-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270109T210000
 DTEND;TZID=Europe/Stockholm:20270109T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -828,7 +756,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270110-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -846,7 +774,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270110-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270110T130000
 DTEND;TZID=Europe/Stockholm:20270110T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -864,7 +792,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270110-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270110T180000
 DTEND;TZID=Europe/Stockholm:20270110T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -882,7 +810,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270110-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270110T210000
 DTEND;TZID=Europe/Stockholm:20270110T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -900,7 +828,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270111-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270111T080000
 DTEND;TZID=Europe/Stockholm:20270111T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -918,7 +846,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270111-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270111T130000
 DTEND;TZID=Europe/Stockholm:20270111T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -936,7 +864,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270111-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270111T180000
 DTEND;TZID=Europe/Stockholm:20270111T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -954,7 +882,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270111-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270111T210000
 DTEND;TZID=Europe/Stockholm:20270111T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -972,7 +900,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270112-0800-1200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270112T080000
 DTEND;TZID=Europe/Stockholm:20270112T120000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -990,7 +918,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270112-1300-1700@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270112T130000
 DTEND;TZID=Europe/Stockholm:20270112T170000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -1008,7 +936,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270112-1800-1900@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270112T180000
 DTEND;TZID=Europe/Stockholm:20270112T190000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
@@ -1026,9 +954,81 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270112-2100-2200@stockholm-sk
  ridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270112T210000
 DTEND;TZID=Europe/Stockholm:20270112T220000
+SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
+DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
+ id: 21:00–22:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
+ ba. Belysningen släcks kl. 22.00.\nTiderna kan ändras med kort varsel p
+ å grund av föreningsaktivitet eller väderlek.\nKälla: https://motioner
+ a.stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
+LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
+ idskoplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vasaparkens-skridskoplan-skridskoplanen-20270113-0800-1200@stockholm-sk
+ ridsko
+DTSTAMP:20261231T064651Z
+DTSTART;TZID=Europe/Stockholm:20270113T080000
+DTEND;TZID=Europe/Stockholm:20270113T120000
+SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
+DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
+ id: 08:00–12:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
+ ba (service/spolning 12.00–13.00).\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
+LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
+ idskoplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vasaparkens-skridskoplan-skridskoplanen-20270113-1300-1700@stockholm-sk
+ ridsko
+DTSTAMP:20261231T064651Z
+DTSTART;TZID=Europe/Stockholm:20270113T130000
+DTEND;TZID=Europe/Stockholm:20270113T170000
+SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
+DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
+ id: 13:00–17:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
+ ba (service/spolning 17.00–18.00).\nTiderna kan ändras med kort varsel 
+ på grund av föreningsaktivitet eller väderlek.\nKälla: https://motione
+ ra.stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
+LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
+ idskoplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vasaparkens-skridskoplan-skridskoplanen-20270113-1800-1900@stockholm-sk
+ ridsko
+DTSTAMP:20261231T064651Z
+DTSTART;TZID=Europe/Stockholm:20270113T180000
+DTEND;TZID=Europe/Stockholm:20270113T190000
+SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
+DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
+ id: 18:00–19:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub
+ ba.\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet 
+ eller väderlek.\nKälla: https://motionera.stockholm/hitta-skridskois/skr
+ idskois/vasaparkens-skridskoplan/
+LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
+ idskoplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vasaparkens-skridskoplan-skridskoplanen-20270113-2100-2200@stockholm-sk
+ ridsko
+DTSTAMP:20261231T064651Z
+DTSTART;TZID=Europe/Stockholm:20270113T210000
+DTEND;TZID=Europe/Stockholm:20270113T220000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Utan klubba)
 DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
  id: 21:00–22:00\nKlubbregel: Utan klubba\nInfo: Öppen åkning utan klub

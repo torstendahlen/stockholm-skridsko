@@ -38,7 +38,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261228-0830-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261228T083000
 DTEND;TZID=Europe/Stockholm:20261228T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261228-1900-2000@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261228T190000
 DTEND;TZID=Europe/Stockholm:20261228T200000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261229-0830-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261229T083000
 DTEND;TZID=Europe/Stockholm:20261229T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261229-1900-2000@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261229T190000
 DTEND;TZID=Europe/Stockholm:20261229T200000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261230-0830-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261230T083000
 DTEND;TZID=Europe/Stockholm:20261230T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261230-1900-2300@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261230T190000
 DTEND;TZID=Europe/Stockholm:20261230T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -158,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20261231-0830-1800@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261231T083000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -178,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270101-0900-1800@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270101T090000
 DTEND;TZID=Europe/Stockholm:20270101T180000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -198,7 +198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270102-1100-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270102T110000
 DTEND;TZID=Europe/Stockholm:20270102T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -218,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270103-1100-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270103T110000
 DTEND;TZID=Europe/Stockholm:20270103T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -238,7 +238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270103-1700-2300@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270103T170000
 DTEND;TZID=Europe/Stockholm:20270103T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -258,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270104-0830-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270104T083000
 DTEND;TZID=Europe/Stockholm:20270104T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -278,7 +278,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270104-1900-2000@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270104T190000
 DTEND;TZID=Europe/Stockholm:20270104T200000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -298,7 +298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270105-0830-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270105T083000
 DTEND;TZID=Europe/Stockholm:20270105T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -318,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270105-1900-2000@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270105T190000
 DTEND;TZID=Europe/Stockholm:20270105T200000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -338,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270106-1800-2300@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270106T180000
 DTEND;TZID=Europe/Stockholm:20270106T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -358,7 +358,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270107-0830-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270107T083000
 DTEND;TZID=Europe/Stockholm:20270107T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -378,7 +378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270107-1900-2000@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270107T190000
 DTEND;TZID=Europe/Stockholm:20270107T200000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -398,7 +398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270108-0830-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270108T083000
 DTEND;TZID=Europe/Stockholm:20270108T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -418,7 +418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270109-1100-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270109T110000
 DTEND;TZID=Europe/Stockholm:20270109T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -438,7 +438,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270110-1100-1600@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270110T110000
 DTEND;TZID=Europe/Stockholm:20270110T160000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl
@@ -458,7 +458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-rundbana-och-innerplan-20270110-1700-2300@stock
  holm-skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270110T170000
 DTEND;TZID=Europe/Stockholm:20270110T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Rundbana och innerplan (Utan kl

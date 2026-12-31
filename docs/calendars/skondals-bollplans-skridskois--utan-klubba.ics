@@ -33,30 +33,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:skondals-bollplans-skridskois-skridskoisen-20261230-0800-2200@stockholm
- -skridsko
-DTSTAMP:20261230T161708Z
-DTSTART;TZID=Europe/Stockholm:20261230T080000
-DTEND;TZID=Europe/Stockholm:20261230T220000
-SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
-DESCRIPTION:Anläggning: Sköndals bollplans skridskois\nIsyta: Skridskoise
- n\nTid: 08:00–22:00\nKlubbregel: Allmän åkning\nInfo: 2026-11-30: Skri
- dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
- en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
- ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
- ller väderlek.\nKälla: https://motionera.stockholm/hitta-skridskois/skri
- dskois/skondals-skridskois/
-LOCATION:Sköndals bollplans skridskois\, Smörbrödsvägen/ Perstorpsväge
- n\, 12867 Sköndal
-URL:https://motionera.stockholm/hitta-skridskois/skridskois/skondals-skrids
- kois/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20261231-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -77,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270101-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -98,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270102-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -119,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270103-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -140,7 +119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270104-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -161,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270105-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -182,7 +161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270106-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -203,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270107-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -224,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270108-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -245,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270109-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -266,7 +245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270110-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -287,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270111-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270111T080000
 DTEND;TZID=Europe/Stockholm:20270111T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
@@ -308,9 +287,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:skondals-bollplans-skridskois-skridskoisen-20270112-0800-2200@stockholm
  -skridsko
-DTSTAMP:20261230T161708Z
+DTSTAMP:20261231T064651Z
 DTSTART;TZID=Europe/Stockholm:20270112T080000
 DTEND;TZID=Europe/Stockholm:20270112T220000
+SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
+DESCRIPTION:Anläggning: Sköndals bollplans skridskois\nIsyta: Skridskoise
+ n\nTid: 08:00–22:00\nKlubbregel: Allmän åkning\nInfo: 2026-11-30: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://motionera.stockholm/hitta-skridskois/skri
+ dskois/skondals-skridskois/
+LOCATION:Sköndals bollplans skridskois\, Smörbrödsvägen/ Perstorpsväge
+ n\, 12867 Sköndal
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/skondals-skrids
+ kois/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skondals-bollplans-skridskois-skridskoisen-20270113-0800-2200@stockholm
+ -skridsko
+DTSTAMP:20261231T064651Z
+DTSTART;TZID=Europe/Stockholm:20270113T080000
+DTEND;TZID=Europe/Stockholm:20270113T220000
 SUMMARY:⛸️ Sköndals bollplans skridskois – Skridskoisen (Öppen is)
 DESCRIPTION:Anläggning: Sköndals bollplans skridskois\nIsyta: Skridskoise
  n\nTid: 08:00–22:00\nKlubbregel: Allmän åkning\nInfo: 2026-11-30: Skri

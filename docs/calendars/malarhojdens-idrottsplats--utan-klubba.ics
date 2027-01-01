@@ -34,7 +34,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261228-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20261228T120000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261229-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20261229T120000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261230-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20261230T120000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -91,7 +91,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20261231-0800-1800@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -110,7 +110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270102-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270103-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -148,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270104-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270104T120000
 DTEND;TZID=Europe/Stockholm:20270104T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -167,7 +167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270105-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270105T120000
 DTEND;TZID=Europe/Stockholm:20270105T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -186,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270106-0800-1200@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T120000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is) [Ändrad
@@ -207,7 +207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270107-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270107T120000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is) [Ändrad
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270108-1200-1500@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270108T120000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -247,7 +247,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270109-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)
@@ -266,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malarhojdens-idrottsplats-ishall-a-20270110-0800-0930@stockholm-skridsk
  o
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T093000
 SUMMARY:⛸️ Mälarhöjdens idrottsplats – Ishall A (Delad is)

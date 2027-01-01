@@ -38,7 +38,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270101-1700-2300@stockholm-skridsko
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270101T170000
 DTEND;TZID=Europe/Stockholm:20270101T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270102-0900-1100@stockholm-skridsko
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270102T090000
 DTEND;TZID=Europe/Stockholm:20270102T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270103-1000-1100@stockholm-skridsko
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270103T100000
 DTEND;TZID=Europe/Stockholm:20270103T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270108-1700-2300@stockholm-skridsko
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270108T170000
 DTEND;TZID=Europe/Stockholm:20270108T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -119,7 +119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270109-0900-1100@stockholm-skridsko
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270109T090000
 DTEND;TZID=Europe/Stockholm:20270109T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270110-1000-1100@stockholm-skridsko
-DTSTAMP:20261231T064651Z
+DTSTAMP:20270101T012741Z
 DTSTART;TZID=Europe/Stockholm:20270110T100000
 DTEND;TZID=Europe/Stockholm:20270110T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido

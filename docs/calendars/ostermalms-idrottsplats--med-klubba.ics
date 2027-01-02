@@ -33,7 +33,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261228-1200-1530@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261228T120000
 DTEND;TZID=Europe/Stockholm:20261228T153000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261229-1100-1430@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261229T110000
 DTEND;TZID=Europe/Stockholm:20261229T143000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261230-1200-1500@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261230T120000
 DTEND;TZID=Europe/Stockholm:20261230T150000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20261231-0800-1800@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -105,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270101-0800-1800@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T180000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -124,7 +124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270101-1700-2300@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270101T170000
 DTEND;TZID=Europe/Stockholm:20270101T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -144,7 +144,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270102-0900-1100@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270102T090000
 DTEND;TZID=Europe/Stockholm:20270102T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -163,7 +163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270102-1000-1130@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270102T100000
 DTEND;TZID=Europe/Stockholm:20270102T113000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -182,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270103-1000-1100@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270103T100000
 DTEND;TZID=Europe/Stockholm:20270103T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -201,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270103-1200-1330@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270103T120000
 DTEND;TZID=Europe/Stockholm:20270103T133000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -219,7 +219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270104-1100-1400@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270104T110000
 DTEND;TZID=Europe/Stockholm:20270104T140000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -237,7 +237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270105-1200-1500@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270105T120000
 DTEND;TZID=Europe/Stockholm:20270105T150000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -255,7 +255,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270106-0800-1100@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -273,7 +273,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270107-1200-1450@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270107T120000
 DTEND;TZID=Europe/Stockholm:20270107T145000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -291,7 +291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270108-1200-1500@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270108T120000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -310,7 +310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270108-1700-2300@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270108T170000
 DTEND;TZID=Europe/Stockholm:20270108T230000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -331,7 +331,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270109-0900-1100@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270109T090000
 DTEND;TZID=Europe/Stockholm:20270109T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -351,7 +351,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270109-1000-1130@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270109T100000
 DTEND;TZID=Europe/Stockholm:20270109T113000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)
@@ -370,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-halvcirkelformade-isar-pa-sidorna-av-innerplan-
  20270110-1000-1100@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270110T100000
 DTEND;TZID=Europe/Stockholm:20270110T110000
 SUMMARY:⛸️ Östermalms idrottsplats – Halvcirkelformade isar på sido
@@ -390,7 +390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ostermalms-idrottsplats-ishallen-20270110-1200-1330@stockholm-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270110T120000
 DTEND;TZID=Europe/Stockholm:20270110T133000
 SUMMARY:⛸️ Östermalms idrottsplats – Ishallen (Delad is)

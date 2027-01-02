@@ -34,7 +34,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261228-1400-1630@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261228T140000
 DTEND;TZID=Europe/Stockholm:20261228T163000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261229-1400-1630@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261229T140000
 DTEND;TZID=Europe/Stockholm:20261229T163000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -70,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261230-1400-1630@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261230T140000
 DTEND;TZID=Europe/Stockholm:20261230T163000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261231-0800-1100@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261231T080000
 DTEND;TZID=Europe/Stockholm:20261231T110000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -106,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20261231-1600-1800@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261231T160000
 DTEND;TZID=Europe/Stockholm:20261231T180000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -124,7 +124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270101-0800-1800@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270101T080000
 DTEND;TZID=Europe/Stockholm:20270101T180000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -142,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270102-1400-1530@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270102T140000
 DTEND;TZID=Europe/Stockholm:20270102T153000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -160,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270103-1200-1330@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270103T120000
 DTEND;TZID=Europe/Stockholm:20270103T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -178,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270104-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270104T110000
 DTEND;TZID=Europe/Stockholm:20270104T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -196,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270105-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270105T110000
 DTEND;TZID=Europe/Stockholm:20270105T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -214,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270106-0800-1400@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T140000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -232,7 +232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270107-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270107T110000
 DTEND;TZID=Europe/Stockholm:20270107T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270108-1100-1330@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270108T110000
 DTEND;TZID=Europe/Stockholm:20270108T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -268,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270109-1400-1530@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270109T140000
 DTEND;TZID=Europe/Stockholm:20270109T153000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)
@@ -286,7 +286,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zinkensdamms-idrottsplats-ishallen-20270110-1200-1330@stockholm-skridsk
  o
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270110T120000
 DTEND;TZID=Europe/Stockholm:20270110T133000
 SUMMARY:⛸️ Zinkensdamms idrottsplats – Ishallen (Delad is)

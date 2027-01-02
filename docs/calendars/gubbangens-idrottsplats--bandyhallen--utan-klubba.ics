@@ -36,7 +36,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20261228-1000-1500@stockholm-skrids
  ko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261228T100000
 DTEND;TZID=Europe/Stockholm:20261228T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)
@@ -54,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20261229-1100-1500@stockholm-skrids
  ko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20261229T110000
 DTEND;TZID=Europe/Stockholm:20261229T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20270107-1100-1500@stockholm-skrids
  ko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270107T110000
 DTEND;TZID=Europe/Stockholm:20270107T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)
@@ -90,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gubbangens-idrottsplats-bandyhallen-20270108-1000-1500@stockholm-skrids
  ko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270108T100000
 DTEND;TZID=Europe/Stockholm:20270108T150000
 SUMMARY:⛸️ Gubbängens idrottsplats – Bandyhallen (Delad is)

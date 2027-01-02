@@ -32,29 +32,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eriksdals-bollplans-skridskois-skridskoisen-20270101-0800-2200@stockhol
- m-skridsko
-DTSTAMP:20270101T012741Z
-DTSTART;TZID=Europe/Stockholm:20270101T080000
-DTEND;TZID=Europe/Stockholm:20270101T220000
-SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
-DESCRIPTION:Anläggning: Eriksdals bollplans skridskois\nIsyta: Skridskoise
- n\nTid: 08:00–22:00\nKlubbregel: Allmän åkning\nInfo: 2026-11-28: Skri
- dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
- en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
- ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
- ller väderlek.\nKälla: https://motionera.stockholm/hitta-skridskois/skri
- dskois/eriksdals-bollplans-skridskois/
-LOCATION:Eriksdals bollplans skridskois\, Ringvägen 70\, 11861 Stockholm
-URL:https://motionera.stockholm/hitta-skridskois/skridskois/eriksdals-bollp
- lans-skridskois/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270102-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270102T080000
 DTEND;TZID=Europe/Stockholm:20270102T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -74,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270103-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270103T080000
 DTEND;TZID=Europe/Stockholm:20270103T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -94,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270104-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270104T080000
 DTEND;TZID=Europe/Stockholm:20270104T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -114,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270105-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270105T080000
 DTEND;TZID=Europe/Stockholm:20270105T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -134,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270106-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270106T080000
 DTEND;TZID=Europe/Stockholm:20270106T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -154,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270107-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270107T080000
 DTEND;TZID=Europe/Stockholm:20270107T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -174,7 +154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270108-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270108T080000
 DTEND;TZID=Europe/Stockholm:20270108T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -194,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270109-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270109T080000
 DTEND;TZID=Europe/Stockholm:20270109T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -214,7 +194,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270110-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270110T080000
 DTEND;TZID=Europe/Stockholm:20270110T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -234,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270111-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270111T080000
 DTEND;TZID=Europe/Stockholm:20270111T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -254,7 +234,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270112-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270112T080000
 DTEND;TZID=Europe/Stockholm:20270112T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -274,7 +254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270113-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270113T080000
 DTEND;TZID=Europe/Stockholm:20270113T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
@@ -294,9 +274,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eriksdals-bollplans-skridskois-skridskoisen-20270114-0800-2200@stockhol
  m-skridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270114T080000
 DTEND;TZID=Europe/Stockholm:20270114T220000
+SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
+DESCRIPTION:Anläggning: Eriksdals bollplans skridskois\nIsyta: Skridskoise
+ n\nTid: 08:00–22:00\nKlubbregel: Allmän åkning\nInfo: 2026-11-28: Skri
+ dskoisen är frusen och färdig att åka på. Välkommen! Konstfrusen/öpp
+ en is som normalt sett alltid är öppen för allmänheten (ej bokningsbar
+ ).\nTiderna kan ändras med kort varsel på grund av föreningsaktivitet e
+ ller väderlek.\nKälla: https://motionera.stockholm/hitta-skridskois/skri
+ dskois/eriksdals-bollplans-skridskois/
+LOCATION:Eriksdals bollplans skridskois\, Ringvägen 70\, 11861 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/eriksdals-bollp
+ lans-skridskois/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eriksdals-bollplans-skridskois-skridskoisen-20270115-0800-2200@stockhol
+ m-skridsko
+DTSTAMP:20270102T064400Z
+DTSTART;TZID=Europe/Stockholm:20270115T080000
+DTEND;TZID=Europe/Stockholm:20270115T220000
 SUMMARY:⛸️ Eriksdals bollplans skridskois – Skridskoisen (Öppen is)
 DESCRIPTION:Anläggning: Eriksdals bollplans skridskois\nIsyta: Skridskoise
  n\nTid: 08:00–22:00\nKlubbregel: Allmän åkning\nInfo: 2026-11-28: Skri

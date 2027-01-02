@@ -32,27 +32,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:vasaparkens-skridskoplan-skridskoplanen-20270101-1900-2100@stockholm-sk
- ridsko
-DTSTAMP:20270101T012741Z
-DTSTART;TZID=Europe/Stockholm:20270101T190000
-DTEND;TZID=Europe/Stockholm:20270101T210000
-SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
-DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
- id: 19:00–21:00\nKlubbregel: Med klubba\nInfo: Spel med klubbor är till
- åtet dagligen kl. 19.00–21.00.\nTiderna kan ändras med kort varsel på
-  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
- stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
-LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
-URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
- idskoplan/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270102-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270102T190000
 DTEND;TZID=Europe/Stockholm:20270102T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -70,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270103-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270103T190000
 DTEND;TZID=Europe/Stockholm:20270103T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -88,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270104-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270104T190000
 DTEND;TZID=Europe/Stockholm:20270104T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -106,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270105-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270105T190000
 DTEND;TZID=Europe/Stockholm:20270105T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -124,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270106-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270106T190000
 DTEND;TZID=Europe/Stockholm:20270106T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -142,7 +124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270107-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270107T190000
 DTEND;TZID=Europe/Stockholm:20270107T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -160,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270108-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270108T190000
 DTEND;TZID=Europe/Stockholm:20270108T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -178,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270109-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270109T190000
 DTEND;TZID=Europe/Stockholm:20270109T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -196,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270110-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270110T190000
 DTEND;TZID=Europe/Stockholm:20270110T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -214,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270111-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270111T190000
 DTEND;TZID=Europe/Stockholm:20270111T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -232,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270112-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270112T190000
 DTEND;TZID=Europe/Stockholm:20270112T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -250,7 +232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270113-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270113T190000
 DTEND;TZID=Europe/Stockholm:20270113T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
@@ -268,9 +250,27 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vasaparkens-skridskoplan-skridskoplanen-20270114-1900-2100@stockholm-sk
  ridsko
-DTSTAMP:20270101T012741Z
+DTSTAMP:20270102T064400Z
 DTSTART;TZID=Europe/Stockholm:20270114T190000
 DTEND;TZID=Europe/Stockholm:20270114T210000
+SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
+DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
+ id: 19:00–21:00\nKlubbregel: Med klubba\nInfo: Spel med klubbor är till
+ åtet dagligen kl. 19.00–21.00.\nTiderna kan ändras med kort varsel på
+  grund av föreningsaktivitet eller väderlek.\nKälla: https://motionera.
+ stockholm/hitta-skridskois/skridskois/vasaparkens-skridskoplan/
+LOCATION:Vasaparkens skridskoplan\, Dalagatan/Odengatan\, 11322 Stockholm
+URL:https://motionera.stockholm/hitta-skridskois/skridskois/vasaparkens-skr
+ idskoplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vasaparkens-skridskoplan-skridskoplanen-20270115-1900-2100@stockholm-sk
+ ridsko
+DTSTAMP:20270102T064400Z
+DTSTART;TZID=Europe/Stockholm:20270115T190000
+DTEND;TZID=Europe/Stockholm:20270115T210000
 SUMMARY:⛸️ Vasaparkens skridskoplan – Skridskoplanen (Med klubba)
 DESCRIPTION:Anläggning: Vasaparkens skridskoplan\nIsyta: Skridskoplanen\nT
  id: 19:00–21:00\nKlubbregel: Med klubba\nInfo: Spel med klubbor är till
